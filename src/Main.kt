@@ -28,7 +28,6 @@ fun main() {
             validacao = { senha -> senha.contains("SATC") }
         )
     )
-
     var senhaValida: Boolean
 
     do {
